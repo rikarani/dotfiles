@@ -187,7 +187,7 @@
       "background": {
         "blur": true,
         "enabled": false,
-        "opacity": 0.2
+        "opacity": 0.1
       },
       "enabled": true,
       "invertColors": false,
@@ -294,7 +294,7 @@
         "id": "network"
       },
       {
-        "enabled": true,
+        "enabled": false,
         "id": "bluetooth"
       },
       {
@@ -320,7 +320,7 @@
       "maxWindowIcons": 5,
       "occupiedBg": false,
       "occupiedLabel": "󰮯",
-      "perMonitorWorkspaces": true,
+      "perMonitor": true,
       "showWindows": true,
       "showWindowsOnSpecialWorkspaces": true,
       "shown": 5,
@@ -568,15 +568,18 @@
     "vimKeybinds": false
   },
   "lock": {
-    "enableFprint": true,
-    "enableHowdy": true,
     "enabled": true,
-    "hideNotifs": false,
-    "maxFprintTries": 3,
-    "maxHowdyTries": 3,
+    "hidden": false,
+    "useWallpaper": false,
     "recolourLogo": true,
-    "triggerHowdyOnWake": true,
-    "useWallpaper": false
+    "enableFprint": true,
+    "maxFprintTries": 3,
+    "enableFaceAuth": false,
+    "faceAuthProvider": "Howdy",
+    "maxFaceAuthTries": 3,
+    "triggerFaceAuthOnWake": true,
+    "hideNotifs": false,
+    "enableSessionControls": true
   },
   "nexus": {
     "networkRescanInterval": 15000,
@@ -621,9 +624,9 @@
       }
     ],
     "smartScheme": true,
-    "useFahrenheit": false,
-    "useFahrenheitPerformance": false,
-    "useTwelveHourClock": false,
+    "weatherUnits": "Celsius",
+    "sensorUnits": "Celsius",
+    "clockFormat": "TwentyFourHour",
     "visualiserBars": 60,
     "weatherLocation": ""
   },
@@ -691,7 +694,7 @@
       "audioOutputChanged": true,
       "capsLockChanged": true,
       "chargingChanged": true,
-      "configLoaded": false,
+      "configLoaded": true,
       "dndChanged": true,
       "fullscreen": "off",
       "gameModeChanged": true,

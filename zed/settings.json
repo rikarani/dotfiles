@@ -2,7 +2,14 @@
 {
   // Appearance
   "cli_default_open_behavior": "new_window",
-  "agent_servers": {},
+  "agent_servers": {
+    "antigravity-acp": {
+      "default_config_options": {
+        "model": "gemini-pro-agent",
+      },
+      "type": "registry",
+    },
+  },
   "proxy": "",
   "project_panel": {
     "dock": "left",
@@ -36,42 +43,6 @@
   },
   "agent": {
     "dock": "right",
-    "favorite_models": [
-      {
-        "provider": "google",
-        "model": "gemini-3.5-flash",
-        "enable_thinking": true,
-        "effort": "high",
-      },
-      {
-        "provider": "google",
-        "model": "gemini-3.1-flash-lite",
-        "enable_thinking": true,
-        "effort": "high",
-      },
-      {
-        "provider": "google",
-        "model": "gemini-3-flash-preview",
-        "enable_thinking": true,
-        "effort": "high",
-      },
-      {
-        "provider": "google",
-        "model": "gemini-2.5-flash-lite",
-        "enable_thinking": true,
-      },
-      {
-        "provider": "google",
-        "model": "gemini-2.5-flash",
-        "enable_thinking": true,
-      },
-      {
-        "provider": "zed.dev",
-        "model": "claude-sonnet-5",
-        "enable_thinking": true,
-        "effort": "medium",
-      },
-    ],
     "default_model": {
       "effort": "medium",
       "provider": "zed.dev",
@@ -79,8 +50,8 @@
       "enable_thinking": true,
     },
     "commit_message_model": {
-      "provider": "copilot_chat",
-      "model": "",
+      "provider": "zed.dev",
+      "model": "gpt-6-luna",
     },
   },
   // Individual Languages
